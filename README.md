@@ -2,10 +2,6 @@
 
 A personal portfolio website for **Varsha M**, a B.Sc. Information Technology student aspiring to build a career as a Data Analyst. The site presents my skills, projects, internship experience, education and certifications in one clean, responsive page.
 
-🔗 **Live site:** [https://varsha-analyzer.github.io/](https://varsha-analyzer.github.io/)
-
----
-
 ## About This Project
 
 This is a single-page static website built with plain HTML and CSS, with a light green theme inspired by fresh leaf colors. It is fully responsive, so it works on desktop, tablet and mobile screens.
